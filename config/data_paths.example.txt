@@ -1,0 +1,22 @@
+# Local data paths — copy this file to data_paths.txt (same folder) and
+# fill in the values below. data_paths.txt is git-ignored, so it never
+# gets committed or shared publicly.
+#
+# Primary option: if your real index files live under one root folder
+# (one subfolder per index, matching config/indices.yaml's `filename`
+# entries), just set DATA_DIR. Each index's full path is then built as
+# DATA_DIR + <that index's filename>.
+#
+# Lines starting with # are ignored. Format: KEY = value
+
+DATA_DIR =
+
+# Advanced: override any single index's full path directly, instead of
+# (or in addition to) DATA_DIR. Takes priority over DATA_DIR for that
+# index. Leave blank to use DATA_DIR or the sample default.
+SDGI_PATH =
+TPI_PATH =
+SSI_PATH =
+GGI_PATH =
+HDI_PATH =
+GSCI_PATH =

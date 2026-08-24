@@ -1,0 +1,19 @@
+cff-version: 1.2.0
+message: "If you use this software, please cite both the software and the associated paper."
+title: "IPCM: Index Pairwise Comparison Method"
+authors:
+  - family-names: Usubiaga-Liaño
+    given-names: Arkaitz
+  - family-names: Chukova
+    given-names: Regina
+license: MIT
+repository-code: "https://github.com/arkaitzus/index-comparison-method"
+preferred-citation:
+  type: article
+  title: "Beyond correlation: Assessing differences in sustainable development indices through the Index Pairwise Comparison Method"
+  authors:
+    - family-names: Usubiaga-Liaño
+      given-names: Arkaitz
+    - family-names: Chukova
+      given-names: Regina
+  journal: "Social Indicators Research"

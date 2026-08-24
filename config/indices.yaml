@@ -1,0 +1,37 @@
+# Configuration for the IPCM analysis pipeline.
+#
+# Paths below point at the small synthetic dataset shipped in data/sample/
+# so the pipeline runs end-to-end out of the box.
+#
+# To reproduce the paper's results: copy config/data_paths.example.txt to
+# config/data_paths.txt (git-ignored) and set DATA_DIR to the root folder
+# holding your real index data. Each index's `filename` below (relative
+# to DATA_DIR) already matches the original data layout -- one subfolder
+# per index under a common root. `path` stays as
+# the sample-data fallback used whenever DATA_DIR isn't set.
+
+year: 2019
+
+dimensions: [idx, economy, society, environment]
+
+output_dir: outputs
+
+indices:
+  sdgi:
+    path: ../data/sample/sdgi.csv
+    filename: Sustainable Development Goals Index/SDGI_2010-2024.xlsx
+  tpi:
+    path: ../data/sample/tpi.csv
+    filename: Transitions Performance Index/TPI_2011-2020.xlsx
+  ssi:
+    path: ../data/sample/ssi.csv
+    filename: Sustainable Society Index/SSI_2010-2021.xlsx
+  ggi:
+    path: ../data/sample/ggi.csv
+    filename: Green Growth Index/GGI_2010-2024.xlsx
+  hdi:
+    path: ../data/sample/hdi.csv
+    filename: Harmonic Development Index/HDI_2010-2023.xlsx
+  gsci:
+    path: ../data/sample/gsci.csv
+    filename: Global Sustainable Competitiveness Index/GSCI_2010-2025.xlsx
